@@ -1,0 +1,6 @@
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - '@tailwindcss/oxide'
+
+overrides:
+  '@tailwindcss/oxide>tar': ^8.0.0
