@@ -134,9 +134,13 @@ document.addEventListener("DOMContentLoaded", function () {
           }
         }
         // Render badges
-        badgeContainer.innerHTML = checked.length
-          ? checked.map(v => `<span class="badge badge-outline badge-sm">${v}</span>`).join(" ")
-          : "";
+        const badges = checked.map((value) => {
+          const badge = document.createElement("span");
+          badge.className = "badge badge-outline badge-sm";
+          badge.textContent = value;
+          return badge;
+        });
+        badgeContainer.replaceChildren(...badges);
       }
     });
   }
