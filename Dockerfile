@@ -1,13 +1,13 @@
 ARG NODE_VERSION=24
 ARG ALPINE_VERSION=3.22
-ARG GO_VERSION=1.27.3
+ARG GO_VERSION=1.26
 
 FROM node:${NODE_VERSION}-alpine${ALPINE_VERSION} as nodebuild
 WORKDIR /app
 
 RUN corepack enable
 
-COPY package.json pnpm-lock.yaml tailwind.config.js ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
 
 COPY templates ./templates
