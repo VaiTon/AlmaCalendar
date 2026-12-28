@@ -7,7 +7,7 @@ toolchain go1.27.3
 require (
 	github.com/arran4/golang-ical v0.3.8
 	github.com/cartabinaria/unibo-go v0.5.2
-	github.com/gin-contrib/multitemplate v1.1.6
+	github.com/gin-contrib/multitemplate v1.1.7
 	github.com/gin-contrib/size v1.0.2
 	github.com/gin-gonic/gin v1.12.0
 	github.com/lf4096/gin-compress v0.1.0
@@ -46,8 +46,8 @@ require (
 	github.com/ugorji/go/codec v1.3.2 // indirect
 	go.mongodb.org/mongo-driver/v2 v2.10.1 // indirect
 	golang.org/x/arch v0.33.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
